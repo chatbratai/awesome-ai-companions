@@ -141,8 +141,9 @@ Live version with new entries: **[aibotchatting.com/changes](https://aibotchatti
 |---|---|
 | [`data/apps.json`](data/apps.json) / [`data/apps.csv`](data/apps.csv) | AI companion apps: App Store status, platforms, notes, last-verified date |
 | [`data/changes.json`](data/changes.json) / [`data/changes.csv`](data/changes.csv) | Dated, sourced log of removals, outages, bankruptcies and policy changes |
+| [`data/qa.jsonl`](data/qa.jsonl) / [`data/qa.csv`](data/qa.csv) | 125 question-and-answer pairs, each with a `source_url` to the full article |
 
-Live API-style copies: [https://aibotchatting.com/data/apps.json](https://aibotchatting.com/data/apps.json) · Full text for LLMs: [https://aibotchatting.com/llms-full.txt](https://aibotchatting.com/llms-full.txt) · RSS: [https://aibotchatting.com/rss.xml](https://aibotchatting.com/rss.xml)
+Also on Hugging Face: [aibotchatting/ai-companion-faq](https://huggingface.co/datasets/aibotchatting/ai-companion-faq) · Live API-style copies: [https://aibotchatting.com/data/apps.json](https://aibotchatting.com/data/apps.json) · Full text for LLMs: [https://aibotchatting.com/llms-full.txt](https://aibotchatting.com/llms-full.txt) · RSS: [https://aibotchatting.com/rss.xml](https://aibotchatting.com/rss.xml)
 
 ## How to cite
 
