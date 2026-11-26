@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "AI Bot Chatting: AI companion app tracker"
+type: dataset
+authors:
+  - family-names: Williams
+    given-names: "Garret E."
+url: "https://aibotchatting.com/changes/"
+repository-code: "https://github.com/chatbratai/awesome-ai-companions"
+license: CC-BY-4.0
+date-released: "2026-11-26"
+keywords: [ai companions, ai roleplay, character ai alternatives, ai memory, ai anime chat, app store, dataset]

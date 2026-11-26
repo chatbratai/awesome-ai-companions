@@ -1,0 +1,69 @@
+{
+  "source": "https://aibotchatting.com/changes/",
+  "license": "CC BY 4.0",
+  "updated": "2026-11-26",
+  "changes": [
+    {
+      "date": "2026-11-26",
+      "app": "App Store",
+      "kind": "status",
+      "text": "Our check of the Apple US store: Character.AI, Replika, Nomi, Kindroid, Janitor AI and Swerve listed; PolyBuzz, Chai and Talkie not listed.",
+      "url": "https://aibotchatting.com/news/character-ai-bankruptcy-app-store-removals/"
+    },
+    {
+      "date": "2026-11-25",
+      "app": "Talkie",
+      "kind": "removed",
+      "text": "Apple removes Talkie from the App Store worldwide, citing sexual content. Still on Google Play.",
+      "source": "https://appleinsider.com/articles/26/11/26/ai-chatbot-companion-app-talkie-pulled-from-apple-app-store-after-investigation",
+      "url": ""
+    },
+    {
+      "date": "2026-11-09",
+      "app": "Chai",
+      "kind": "restored",
+      "text": "Chai personas and memory come back online after going dark on November 3.",
+      "source": "https://companionhunt.com/news/chai-personas-gone/",
+      "url": ""
+    },
+    {
+      "date": "2026-11-03",
+      "app": "Chai",
+      "kind": "outage",
+      "text": "Chai personas and memory stop working.",
+      "source": "https://companionhunt.com/news/chai-personas-gone/",
+      "url": ""
+    },
+    {
+      "date": "2026-10-22",
+      "app": "Chai",
+      "kind": "removed",
+      "text": "Chai's iPhone app leaves the App Store. Web and Android still work.",
+      "source": "https://yumina.io/blog/ai-chat-apps-removed-from-app-store",
+      "url": ""
+    },
+    {
+      "date": "2026-10-15",
+      "app": "PolyBuzz",
+      "kind": "removed",
+      "text": "PolyBuzz disappears from the iPhone App Store (approximate date). Web and Android still work.",
+      "url": "https://aibotchatting.com/reviews/polybuzz-review/"
+    },
+    {
+      "date": "2026-10-12",
+      "app": "Character.AI",
+      "kind": "bankruptcy",
+      "text": "Character.AI files for Chapter 11 in Delaware and keeps operating during a court-supervised sale.",
+      "source": "https://www.cnbc.com/2026/10/13/character-ai-chapter-11-disney-bid.html",
+      "url": ""
+    },
+    {
+      "date": "2026-05-14",
+      "app": "Chai",
+      "kind": "change",
+      "text": "Chai users report a message cap of around 330 characters.",
+      "source": "https://piunikaweb.com/2026/05/14/chai-app-text-limit-detailed-roleplay-impossible/",
+      "url": ""
+    }
+  ]
+}

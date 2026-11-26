@@ -1,0 +1,8 @@
+title: "Awesome AI Companions & AI Roleplay"
+description: "Curated, source-linked guide to AI companion and AI roleplay apps, with an open dataset of App Store removals and shutdowns. Full guides at https://aibotchatting.com."
+url: "https://chatbratai.github.io"
+baseurl: "/awesome-ai-companions"
+theme: jekyll-theme-cayman
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+author: "Garret E. Williams"
+exclude: [data/*.csv]
