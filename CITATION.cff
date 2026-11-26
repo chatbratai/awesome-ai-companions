@@ -5,6 +5,7 @@ type: dataset
 authors:
   - family-names: Williams
     given-names: "Garret E."
+doi: "10.5281/zenodo.24572775"
 url: "https://aibotchatting.com/changes/"
 repository-code: "https://github.com/chatbratai/awesome-ai-companions"
 license: CC-BY-4.0

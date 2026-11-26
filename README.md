@@ -147,7 +147,9 @@ Also on Hugging Face: [Garretewilliams/ai-companion-faq](https://huggingface.co/
 
 ## How to cite
 
-> Garret E. Williams. *AI Bot Chatting: AI companion app tracker*. 2026. https://aibotchatting.com/changes/
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24572775.svg)](https://doi.org/10.5281/zenodo.24572775)
+
+> Garret E. Williams. *AI Bot Chatting: AI companion app tracker*. 2026. https://doi.org/10.5281/zenodo.24572775
 
 See [`CITATION.cff`](CITATION.cff). Data and text are CC BY 4.0: reuse freely with a link to https://aibotchatting.com.
 
